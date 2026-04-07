@@ -1,0 +1,411 @@
+* {
+  box-sizing: border-box;
+}
+/* CSS NAVBAR */
+body {
+ 
+  margin: 20px;
+  background: linear-gradient(135deg, #000000);
+  font-family: sans-serif;
+  color: #482727;
+
+}
+
+.navbar {
+  display: flex;
+  width: 100%;
+  max-width:500px;
+  margin: 0 auto;
+  justify-content: center;
+  gap: 2rem;
+  padding: 1rem 3rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.navbar a {
+  position: relative;
+  text-decoration: none;
+  color: #fff;
+  padding: 0.2rem 0.25rem;
+  transition: color 0.25s ease;
+}
+
+.navbar a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -3px;
+  height: 2px;
+  background: #0c2865;
+  border-radius: 2px;
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.25s ease;
+}
+
+.navbar a:hover,
+.navbar a:focus-visible {
+  color: #7f9af5;
+}
+.navbar a:hover::after,
+.navbar a:focus-visible::after {
+  transform: scaleX(1);
+}
+
+body:not(:has(:target)) .navbar a[href="#Inicio"],
+body:has(#Inicio:target) .navbar a[href="#Inicio"],
+body:has(#Información:target) .navbar a[href="#Información"],
+body:has(#Ubicación:target) .navbar a[href="#Ubicación"] {
+  color: #1b5f7a;
+}
+
+body:not(:has(:target)) .navbar a[href="#Inicio"]::after,
+body:has(#Inicio:target) .navbar a[href="#Inicio"]::after,
+body:has(#Información:target) .navbar a[href="#Información"]::after,
+body:has(#Ubicación:target) .navbar a[href="#Ubicación"]::after {
+  transform: scaleX(1);
+}
+
+main {
+  display: none;
+}
+
+/*TITULO DEL INICIO*/
+.Inicio{
+    max-width: 1250px;
+    margin: 50px auto; /*centrado horizontal, arriba*/
+    
+    background: rgb(1, 1, 1);
+    color: #e7e7e7;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(147, 5, 0, 1);
+    text-align: center;
+
+}
+/*CSS SLIDER AUTOMATICO*/
+
+.slider {
+    width: 100%;
+    max-width: 1280px;
+    height: 720px;
+    overflow: hidden;
+    margin: 20px auto;
+}
+
+
+.slides {
+    display: flex;
+    height: 100%;
+    animation: slide 20s infinite;
+}
+
+.slide {
+    min-width: 100%;
+    height: 100%;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain; 
+    display: block;
+}
+
+
+
+/* ANIMACION */
+@keyframes slide {
+    0% { transform: translateX(0); }
+    15% { transform: translateX(0); }
+
+    20% { transform: translateX(-100%); }
+    35% { transform: translateX(-100%); }
+
+    40% { transform: translateX(-200%); }
+    55% { transform: translateX(-200%); }
+
+    60% { transform: translateX(-300%); }
+    75% { transform: translateX(-300%); }
+
+    80% { transform: translateX(-400%); }
+    95% { transform: translateX(-400%); }
+
+    100% { transform: translateX(0); }
+}
+
+/*INFORMACION*/
+/*Quienes somos*/
+
+.qnSomos {
+    max-width: 1250px;
+    margin: 50px auto; /*centrado horizontal, arriba*/
+    
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.1);
+    color: #e7e7e7;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(1, 28, 64, 1);
+    text-align: center;
+    transition: all 0.3s ease; /*animación suave*/
+}
+
+.qnSomos:hover{
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 0 15px #1b5f7a, 0 0 30px rgba(27, 95, 122, 0.5);
+}
+
+.info-qnsomos {
+    max-width: 1250px;
+    margin: 60px auto; /*centrado horizontal, arriba*/
+    
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.1);
+    color: #e7e7e7;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(255, 248, 231, 1);
+    text-align: center;
+    font-size: medium;
+    transition: all 0.3s ease; /*animación suave*/
+
+               
+}
+
+/*Historia*/
+.Historia {
+    max-width: 1250px;
+    margin: 50px auto; /*centrado horizontal, arriba*/
+    
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.1);
+    color: #e7e7e7;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(1, 28, 64, 1);
+    text-align: center;
+    transition: all 0.3s ease; /*animación suave*/
+}
+
+.Historia:hover{
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 0 15px #1b5f7a, 0 0 30px rgba(27, 95, 122, 0.5);
+}
+
+
+.infoHistoria {
+    max-width: 1250px;
+    margin: 50px auto; /*centrado horizontal, arriba*/
+    
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.1);
+    color: #e7e7e7;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(255, 248, 231, 1);
+    text-align: center;
+
+}
+
+/*Monseñor*/
+.Monseñor {
+    max-width: 1250px;
+    margin: 50px auto; /*centrado horizontal, arriba*/
+    
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.1);
+    color: #e7e7e7;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(1, 28, 64, 1);
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.Monseñor:hover{
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 0 15px #1b5f7a, 0 0 30px rgba(27, 95, 122, 0.5);
+}
+
+.infoMonseñor {
+    max-width: 1250px;
+    margin: 50px auto; /*centrado horizontal, arriba */
+    
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.1);
+    color: #e7e7e7;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(255, 248, 231, 1);
+    text-align: center;
+
+}
+
+/*Mision*/
+.Mision {
+    max-width: 1250px;
+    margin: 50px auto; /*centrado horizontal, arriba*/
+    
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.1);
+    color: #e7e7e7;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(1, 28, 64, 1);
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.Mision:hover{
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 0 15px #1b5f7a, 0 0 30px rgba(27, 95, 122, 0.5);
+}
+
+.infoMision {
+    max-width: 1250px;
+    margin: 50px auto; /*centrado horizontal, arriba*/
+    
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.1);
+    color: #e7e7e7;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(255, 248, 231, 1);
+    text-align: center;
+
+}
+
+.info-qnsomos,
+.infoHistoria,
+.infoMonseñor,
+.infoMision {
+    text-align: left;
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+
+/*Horarios y avisos*/
+.contenedor-info {
+    display: flex;
+    justify-content: center; /* centra el bloque */
+    gap: 60px; /* espacio entre las dos cajas */
+    margin: 50px auto;
+    max-width: 1000px;
+}
+
+
+.horario,
+.avisos {
+    flex: 1;
+    
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.1);
+    color: #e7e7e7;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(147, 5, 0, 1);
+    text-align:center;
+    padding-top: 30px;
+
+    transition: all 0.3s ease; /* animación suave */
+}
+
+
+/*EFECTO HOVER*/
+.horario:hover,
+.avisos:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 0 15px #1b5f7a, 0 0 30px rgba(27, 95, 122, 0.5);
+}
+
+
+/*MAPA UBICACION*/
+#map {
+    height: 100vh;
+    width: 100%;
+    margin: 20px auto;
+}
+
+.popup-content {
+    width: 300px;
+}
+
+.popup-content img,
+.popup-content iframe {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* PANEL LATERAL*/
+#panel {
+    position: fixed;
+    top: 0;
+    right: -350px;
+    width: 350px;
+    height: 100%;
+    background: white;
+    box-shadow: -5px 0 15px rgba(0,0,0,0.2);
+    padding: 20px;
+    transition: right 0.3s ease;
+    z-index: 1000;
+    overflow-y: auto;
+}
+
+#panel.active {
+    right: 0;
+}
+
+#panel img,
+#panel iframe {
+    width: 100%;
+    border-radius: 10px;
+}
+
+#panel h3 {
+    margin-top: 0;
+}
+
+#closeBtn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    color: #333;
+}
+
+#closeBtn:hover {
+    color: red;
+}
+
+
+
+
+
+
